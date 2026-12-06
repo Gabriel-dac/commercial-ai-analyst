@@ -3,8 +3,6 @@
 
 **Agente Inteligente de Análise Comercial**
 
-Desenvolvido por Gabriel de Aguiar Cavalcante
-
 ## 📌 Sobre o projeto
 
 O Commercial AI Analyst é um agente de inteligência artificial
