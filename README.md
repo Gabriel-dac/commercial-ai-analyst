@@ -5,7 +5,7 @@
 
 ## 🌐 Demonstração online
 
-[Acesse o Commercial AI Analyst](https://commercial-ai-analyst.streamlit.app/)
+[Commercial AI Analyst](https://commercial-ai-analyst.streamlit.app/)
 
 ## 📌 Sobre o projeto
 
