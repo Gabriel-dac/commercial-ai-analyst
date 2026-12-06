@@ -3,6 +3,10 @@
 
 **Agente Inteligente de Análise Comercial**
 
+## 🌐 Demonstração online
+
+[Acesse o Commercial AI Analyst](https://commercial-ai-analyst.streamlit.app/)
+
 ## 📌 Sobre o projeto
 
 O Commercial AI Analyst é um agente de inteligência artificial
