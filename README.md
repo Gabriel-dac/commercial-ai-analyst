@@ -151,13 +151,6 @@ http://localhost:8501
 - Limitação do volume de resultados das consultas.
 - Tratamento de respostas inválidas da IA.
 
-## ⚠️ Limitações
-
-- A base de dados utilizada é fictícia.
-- A geração de respostas depende da disponibilidade da API.
-- As consultas geradas pela IA podem exigir validação.
-- O relatório executivo utiliza consultas predefinidas.
-
 ## 📈 Melhorias futuras
 
 - Upload de diferentes arquivos Excel e CSV.
